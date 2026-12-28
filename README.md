@@ -13,12 +13,9 @@ It's one plain HTML page with no build step. Everything is worked out in the vis
 
 Only the `public` folder goes on the website.
 
-## Cloudflare Pages settings
+## Hosting
 
-- Production branch: `main`
-- Framework preset: None
-- Build command: `exit 0`
-- Build output directory: `public`
+The site runs on Cloudflare Workers at https://nextdollar.co.nz/. Its settings, including the web addresses, are in `wrangler.jsonc`.
 
 Every push to `main` updates the live site.
 

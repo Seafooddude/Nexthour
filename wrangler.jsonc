@@ -1,0 +1,17 @@
+{
+  // Cloudflare settings for nextdollar.co.nz. The public folder is the website.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "nexthour",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    // Shows public/404.html when an address doesn't exist
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "nextdollar.co.nz", "custom_domain": true },
+    { "pattern": "www.nextdollar.co.nz", "custom_domain": true }
+  ],
+  // Turns off the spare workers.dev address
+  "workers_dev": false
+}
