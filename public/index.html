@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Next Dollar: what will an extra shift or pay rise pay you?</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Next Dollar">
+<meta property="og:description" content="See what an extra shift or a pay rise puts in your bank account after tax in New Zealand.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7c948">
+<meta name="description" content="See what an extra shift or a pay rise puts in your bank account after tax in New Zealand.">
+<style>
+:root{color-scheme:light;--ink:#1f2120;--soft:#5b5e5a;--line:#e2dfd4;--field:#858780;--tint:#fbf8ec;--mid:#1f2120;--gold:#f7c948;--on:#4a4020}
+html{scroll-padding-bottom:max(84px,6em)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Hanken Grotesk",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul{margin:0;padding:0}h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.12;text-wrap:balance}h1{font-size:clamp(32px,4.6vw,50px)}h2{font-size:clamp(24px,2.8vw,32px)}h3{font-size:18px;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:auto;padding-inline:max(16px,3vw)}[hidden]{display:none!important}a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--mid);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>/* Hanken Grotesk, SIL Open Font License 1.1 */
+@font-face{font-family:"Hanken Grotesk";font-weight:100 900;font-display:swap;src:url(/fonts/hanken-grotesk.woff2) format("woff2")}
+</style>
+</head>
+<body>
+<style>
+header{border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:16px}.logo{display:flex;align-items:center;gap:10px;font-weight:750;font-size:19px;letter-spacing:-.02em}.logo svg{width:30px;height:30px}header small{font-size:14px;color:var(--soft)}
+.top{background:linear-gradient(var(--tint) 0 72%,#fff 72%);padding-block:clamp(32px,5vw,60px) 0}.lead{font-size:clamp(17px,1.8vw,20px);color:var(--soft);margin-top:12px;max-width:70ch;text-wrap:balance}
+.calc{display:grid;grid-template:"tabs sum" auto "form sum" auto "form brk" 1fr/minmax(0,1.08fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:clamp(24px,3vw,36px);box-shadow:0 18px 40px -24px rgba(31,33,32,.35)}
+.tabs{grid-area:tabs;padding:clamp(18px,2.6vw,32px) clamp(18px,2.6vw,32px) 0}.sum{grid-area:sum}.res.brk{grid-area:brk;padding-top:0}.brk h2{display:none}.form{grid-area:form;padding:22px clamp(18px,2.6vw,32px) clamp(18px,2.6vw,32px);display:grid;gap:22px;align-content:start}.set{display:grid;gap:20px}
+.pick label{position:relative;display:flex;align-items:center;cursor:pointer}.pick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.pick label:has(:focus-visible){outline:3px solid var(--mid);outline-offset:2px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:4px}.seg label{justify-content:center;min-height:44px;border-radius:7px;font-weight:650;color:var(--soft);transition:background .15s}.seg label:has(:checked){background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--field)}.seg.main label:has(:checked){background:var(--ink);color:#fff;box-shadow:none}
+.f>label,legend{display:block;font-weight:600;font-size:15px;margin-bottom:7px}fieldset{border:0;margin:0;padding:0}legend{padding:0}
+.in{display:flex;align-items:center;height:50px;border:1px solid var(--field);border-radius:9px;background:#fff;overflow:hidden}.in:focus-within{border-color:var(--mid);outline:2px solid var(--mid);outline-offset:1px}.in:has([aria-invalid]){border-color:#b3261e;box-shadow:0 0 0 3px rgba(179,38,30,.2)}.in span{color:var(--soft);padding-left:14px}.in span.suf{padding:0 14px 0 0}
+input[type=text],select{width:100%;height:48px;border:0;background:none;color:var(--ink);font-family:inherit;font-size:17px;font-weight:600;padding:0 14px;outline:0}.in span:not([hidden])+input{padding-left:6px}
+select{appearance:none;padding-right:38px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235b5e5a' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;text-overflow:ellipsis}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:end}.hint{font-size:14.5px;color:var(--soft);line-height:1.45}
+.step button{flex:none;width:50px;height:48px;border:0;background:var(--tint);color:var(--ink);font-family:inherit;font-size:24px;font-weight:500;line-height:1;cursor:pointer}.step button:hover{background:var(--line)}.step button:focus-visible{outline-offset:-3px}.step input{text-align:center}
+.opts{border:1px solid var(--line);border-radius:10px}.opts label{justify-content:space-between;gap:12px;min-height:50px;padding:0 14px;font-weight:550}.opts label+label{border-top:1px solid var(--line)}.opts label::after{content:"";flex:none;width:42px;height:24px;border-radius:12px;background:radial-gradient(circle at 12px 12px,#fff 8.5px,#0000 9.2px) var(--field);transition:background-color .15s}.opts label:has(:checked)::after{background:radial-gradient(circle at 30px 12px,var(--ink) 8.5px,#0000 9.2px) var(--gold);box-shadow:inset 0 0 0 1px var(--field)}
+details{border-top:1px solid var(--line);padding-top:8px}summary{list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px;font-weight:600;cursor:pointer}summary::-webkit-details-marker{display:none}summary::after{content:"";width:9px;height:9px;margin-right:5px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-3px,-3px)}details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}details .set{padding-top:12px}
+.link{font:600 15px/1.2 "Hanken Grotesk",Helvetica,sans-serif;color:var(--mid);background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;justify-self:start}
+.res{background:var(--gold);color:var(--ink);padding:clamp(22px,3vw,40px) clamp(18px,3vw,38px)}.res.sum{padding-bottom:14px}#lab{font-weight:600;color:var(--on)}#say{font-size:clamp(52px,7vw,80px);font-weight:750;letter-spacing:-.04em;line-height:1.05;margin-top:4px}#say.long{font-size:clamp(30px,4vw,48px)}#sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#say2{margin-top:10px;color:var(--on);max-width:40ch}
+#bar{display:flex;gap:2px;height:14px;margin-top:28px;border-radius:7px;overflow:hidden}#bar i{height:100%;transition:width .25s}
+.lines{list-style:none}.lines li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid rgba(31,33,32,.2)}.lines i{width:12px;height:12px;border-radius:3px;margin-top:6px}.lines i[style*="#fff"]{box-shadow:0 0 0 1px var(--on)}.lines b{font-weight:600}.lines small{display:block;font-size:14px;line-height:1.4;color:var(--on)}.lines .tot{border:0;font-size:20px;padding-top:16px}.lines .tot i{margin-top:9px}.lines .tot span,.lines .tot b{font-weight:750}
+#mini{position:fixed;inset:auto 0 0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--gold);color:var(--ink);padding:12px max(16px,3vw) calc(12px + env(safe-area-inset-bottom,0px));transform:translateY(110%);visibility:hidden;transition:transform .2s,visibility .2s}#mini.on{transform:none;visibility:visible}#mini b{font-size:24px;font-weight:750;letter-spacing:-.02em}
+@media(min-width:801px){#mini{display:none}}
+@media(max-width:800px){
+header{background:var(--gold);border:0}header .wrap{min-height:56px}header small{color:var(--on)}
+.top{background:var(--gold);padding-top:10px}h1{font-size:clamp(27px,7.6vw,38px)}.lead{display:none}
+.calc{--g:max(16px,3vw);grid-template:"tabs" "sum" "form" "brk"/minmax(0,1fr);margin:18px calc(var(--g)*-1) 0;border:0;border-radius:0;box-shadow:none}
+.tabs{background:var(--gold);padding:0 var(--g)}.seg.main{background:rgba(255,255,255,.5);border:0}.seg.main label{min-height:48px;color:var(--ink)}
+.res.sum{padding:22px var(--g) 26px}#lab{font-size:15px}#say{font-size:clamp(56px,17vw,84px)}#say2{margin-top:6px}#bar{margin-top:20px;height:16px;border-radius:8px}
+.form{padding:26px var(--g) 12px}.in{height:54px;border-radius:11px}input[type=text],select{height:52px;font-size:18px}.step button{width:64px;height:52px;font-size:28px}.opts label{min-height:56px}.opts,.seg{border-radius:12px}.seg label{border-radius:9px;min-height:48px}
+.res.brk{background:var(--tint);padding:28px var(--g) 18px}.brk h2{display:block;margin-bottom:8px}.brk .lines li{border-color:var(--line)}.brk .lines small{color:var(--soft)}.brk .lines .tot{border-top:2px solid var(--ink);margin-top:-1px}
+#mini{background:var(--ink);color:#fff}#mini b{color:var(--gold)}
+}@media(max-width:340px){.row{grid-template-columns:minmax(0,1fr)}}@media(forced-colors:active){.opts label::after,#bar i,.lines i{forced-color-adjust:none}.seg label:has(:checked){outline:3px solid}}@media(max-width:420px){header small{display:none}}
+</style>
+<header><div class="wrap"><div class="logo"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#1f2120"/><path d="M15 15V1A14 14 0 0 1 28.3 19.3Z" fill="#f7c948"/></svg>Next Dollar</div><small>New Zealand tax rates for 2026/27</small></div></header>
+<main>
+<section class="top"><div class="wrap">
+<h1 id="head">What will an extra shift pay you?</h1><p class="lead">See what reaches your bank account after tax, and where the rest goes.</p>
+<div class="calc">
+<div class="tabs"><div class="seg main pick" role="radiogroup" aria-label="What are you working out?"><label><input type="radio" name="mode" id="m-shift" checked>Extra shift</label><label><input type="radio" name="mode" id="m-raise">Pay rise</label></div></div>
+<div class="res sum"><p id="lab"></p><p id="say"></p><p id="say2"></p><div id="bar" role="img"></div><p id="sr" role="status"></p></div>
+<div class="form">
+  <div class="set" id="f-shift">
+    <div class="row"><div class="f"><label for="rate">Hourly pay</label><div class="in"><span>$</span><input type="text" inputmode="decimal" id="rate" aria-label="Hourly pay, in dollars" value="23.95"></div></div><div class="f"><label for="hours">Usual hours a week</label><div class="in"><input type="text" inputmode="decimal" id="hours" value="15"></div></div></div>
+    <p class="hint" style="margin-top:-12px">Enter your rate before tax. It starts at the adult minimum wage.</p>
+    <div class="f"><label for="xh">Length of the extra shift, in hours</label><div class="in step"><button type="button" data-d="-0.5" aria-label="Half an hour less">−</button><input type="text" inputmode="decimal" id="xh" value="5"><button type="button" data-d="0.5" aria-label="Half an hour more">+</button></div></div>
+    <fieldset><legend>How often</legend><div class="seg pick"><label><input type="radio" name="often" id="once" checked>Just once</label><label><input type="radio" name="often" id="weekly">Every week</label></div></fieldset>
+  </div>
+  <div class="set" id="f-raise" hidden>
+    <div class="row"><div class="f"><label for="pay">Pay now, before tax</label><div class="in"><span>$</span><input type="text" inputmode="decimal" id="pay" aria-label="Pay now, before tax, in dollars" value="68,000"></div></div><div class="f"><label for="payper">Paid as</label><div class="in"><select id="payper"><option value="year">a year</option><option value="hour">an hour</option></select></div></div></div>
+    <div class="f" id="rhbox"><label for="rhours">Hours a week</label><div class="in"><input type="text" inputmode="decimal" id="rhours" value="40"></div></div>
+    <div class="row"><div class="f"><label for="raise">Pay rise</label><div class="in"><span id="rpre">$</span><input type="text" inputmode="decimal" id="raise" value="5"><span class="suf" id="rsuf">%</span></div></div><div class="f"><label for="raiseu">Measured in</label><div class="in"><select id="raiseu"><option value="pct">per cent</option><option value="year">$ a year</option><option value="hour">$ an hour</option></select></div></div></div>
+  </div>
+  <fieldset><legend>Turn on any that apply</legend><div class="opts pick"><label><input type="checkbox" id="ksin">I'm in KiwiSaver</label><label><input type="checkbox" id="sl">I have a student loan</label><label id="caslab"><input type="checkbox" id="casual">I get 8% casual holiday pay</label></div><p class="hint" id="casnote" style="margin-top:8px" hidden>This adds 8% on top of your pay. Not every casual worker gets it this way, so check your job agreement. If your hourly pay already includes it, turn this off.</p></fieldset>
+  <details id="more"><summary>More options</summary><div class="set">
+    <div class="f" id="xratebox"><label for="xrate">The shift pays</label><div class="in"><select id="xrate"><option value="1">Normal rate</option><option value="1.5">Time and a half</option><option value="2">Double time</option></select></div></div>
+    <div class="f" id="ksbox"><label for="ks">KiwiSaver contribution</label><div class="in"><select id="ks"><option value="0.03">3% (temporary rate)</option><option value="0.035" selected>3.5% (default)</option><option value="0.04">4%</option><option value="0.06">6%</option><option value="0.08">8%</option><option value="0.1">10%</option></select></div></div>
+    <div class="opts pick"><label><input type="checkbox" id="ietc">My tax code starts with ME</label></div>
+    <div class="f"><label for="kids">Children, if you get Working for Families</label><div class="in"><select id="kids"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div></div>
+    <div class="f" id="partbox"><label for="partner">Partner's yearly pay, before tax</label><div class="in"><span>$</span><input type="text" inputmode="decimal" id="partner" aria-label="Partner's yearly pay, before tax, in dollars" value="0"></div></div>
+  </div></details>
+  <button type="button" class="link" id="reset">Reset</button>
+</div>
+<div class="res brk"><h2>Where it goes</h2><ul class="lines" id="lines"></ul></div>
+</div></div></section>
+<div id="mini" aria-hidden="true"></div>
+
+<style>
+@media(max-width:800px){.more{padding-block:36px!important}.notes{gap:22px!important;margin-top:16px!important}.notes div{border-top:1px solid var(--line)!important}.notes div:first-child{border:0!important;padding-top:0!important}footer nav div:nth-child(3){grid-column:1/-1}footer nav div:nth-child(3) ul{columns:2;column-gap:24px}}.more{padding-block:clamp(44px,6vw,76px)}.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px;margin-top:24px}.notes div{border-top:2px solid var(--ink);padding-top:14px}.notes p{margin-top:6px;color:var(--soft)}
+.ask{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:24px}.ask>div{background:var(--tint);border-radius:14px;padding:clamp(18px,2.4vw,28px)}.ask .in{max-width:200px;margin-top:14px}.ask label{display:block;color:var(--soft);margin-top:4px}.big{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;line-height:1.2;margin-top:20px}.big+p{margin-top:6px;color:var(--soft)}
+footer{background:#171918;border-top:1px solid #3c3f3d;color:#cfd0ca;font-size:14.5px;padding-block:36px 56px}
+footer nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10em),1fr));gap:28px 24px;max-width:860px;margin-bottom:24px}footer h2{overflow-wrap:anywhere;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;color:var(--gold);margin-bottom:4px}footer ul{list-style:none}
+footer li a,footer li button{display:flex;align-items:center;min-height:44px;width:fit-content;padding:0;border:0;background:none;color:inherit;font:650 15px/1.3 "Hanken Grotesk",Helvetica,sans-serif;letter-spacing:.02em;text-align:left;text-decoration:none;cursor:pointer}footer li a:hover,footer li button:hover{color:#fff;text-decoration:underline}footer :focus-visible{outline-color:var(--gold)}
+footer p{max-width:86ch}footer p+p{margin-top:12px}
+</style>
+<section class="more"><div class="wrap">
+<div id="p-shift"><h2>Good to know</h2><div class="notes" id="tips"></div></div>
+<div id="p-raise" hidden><h2>Before you ask for a pay rise</h2><div class="ask">
+<div><h3>Work out what to ask for</h3><label for="want">Extra you want in your bank each week</label><div class="in"><span>$</span><input type="text" inputmode="decimal" id="want" aria-label="Extra you want in your bank each week, in dollars" value="50"></div><p class="big" id="want-say" aria-live="polite"></p><p id="want-2"></p></div>
+<div><h3>Keep up with prices</h3><label for="cpi">How much prices have gone up</label><div class="in"><input type="text" inputmode="decimal" id="cpi" aria-label="How much prices have gone up, in per cent" value="3.7"><span class="suf">%</span></div><p class="big" id="cpi-say" aria-live="polite"></p><p id="cpi-2"></p></div>
+</div><div class="notes" id="tips2" style="margin-top:36px"></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><nav aria-label="Footer">
+<div><h2>Calculators</h2><ul><li><button type="button" data-go="m-shift">Extra shift</button></li><li><button type="button" data-go="m-raise">Pay rise</button></li><li><button type="button" data-go="m-raise" data-to="p-raise">What to ask for</button></li></ul></div>
+<div><h2>Tax and deductions</h2><ul><li><a href="https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/tax-rates-for-individuals">Income tax rates</a></li><li><a href="https://www.ird.govt.nz/income-tax/income-tax-for-individuals/tax-codes-and-tax-rates-for-individuals/about-tax-codes">Tax codes</a></li><li><a href="https://www.ird.govt.nz/acclevy">ACC levy</a></li><li><a href="https://www.ird.govt.nz/student-loans/living-in-new-zealand-with-a-student-loan/repaying-my-student-loan-when-i-earn-salary-or-wages">Student loans</a></li><li><a href="https://www.ird.govt.nz/kiwisaver-changes">KiwiSaver</a></li></ul></div>
+<div><h2>Pay and support</h2><ul><li><a href="https://www.employment.govt.nz/news-and-updates/minimum-wage-is-increasing-on-1-april-2026">Minimum wage</a></li><li><a href="https://www.employment.govt.nz/pay-and-hours/pay-and-wages/leave-and-holiday-pay/pay-as-you-go-annual-holiday-payments">Casual holiday pay</a></li><li><a href="https://www.stats.govt.nz/information-releases/consumers-price-index-september-2026-quarter/">Price changes</a></li><li><a href="https://www.ird.govt.nz/ietc">Earner credit</a></li><li><a href="https://www.ird.govt.nz/working-for-families/types/family-tax-credit">Family tax credit</a></li><li><a href="https://www.ird.govt.nz/working-for-families/types/in-work-tax-credit">In-work tax credit</a></li></ul></div>
+</nav>
+<p>For people living in New Zealand with one job, on tax code M or ME, using rates from 1 April 2026 to 31 March 2027. It assumes you earn about the same all year, so if you only work part of the year, your tax may be different. It doesn't work for second jobs or contractors, who are taxed differently. Benefits, NZ Super, the Accommodation Supplement and the minimum family tax credit aren't included, and some of these can drop as you earn more. Student loan repayments are worked out as if you're paid weekly. Working for Families includes the temporary extra $50 a week, which could end early. Prices rose 3.7% in the year to September 2026, according to Stats NZ.</p>
+<p>Nothing you type is sent anywhere. Your numbers are saved only in this browser, and Reset clears them.</p>
+<p>Next Dollar is not affiliated with the New Zealand Government or Inland Revenue. Estimates are general information, not financial or tax advice.</p>
+</div></footer>
+<script id="engine">
+/* ---- RATES: 1 April 2026 to 31 March 2027. Update this block each April. ---- */
+const R={
+  year:'2026/27',
+  tax:[[15600,.105],[53500,.175],[78100,.30],[180000,.33],[Infinity,.39]],
+  acc:{rate:.0175,cap:156641},
+  sl:{rate:.12,week:464,per:{52:464,26:928,12:2010.66}},
+  ietc:{from:24000,full:66000,amount:520,abate:.13},
+  esct:[[18720,.105],[64200,.175],[93720,.30],[216000,.33],[Infinity,.39]],
+  wff:{first:7921,other:6454,inWork:7670,inWorkExtra:780,from:44900,abate:.275}, // inWork includes the temporary $50 a week; normally 5070
+  holiday:.08, minFamily:36604, minWage:23.95, startWage:19.16
+};
+const incomeTax=y=>{let t=0,lo=0;for(const[hi,r]of R.tax){if(y>lo)t+=(Math.min(y,hi)-lo)*r;lo=hi}return t};
+const accLevy=y=>Math.min(y,R.acc.cap)*R.acc.rate;
+const earnerCredit=y=>y<R.ietc.from?0:Math.max(0,R.ietc.amount-Math.floor(Math.max(0,y-R.ietc.full))*R.ietc.abate);
+const families=(kids,fam)=>kids<1?0:Math.max(0,R.wff.first+R.wff.other*(kids-1)+R.wff.inWork+R.wff.inWorkExtra*Math.max(0,kids-3)-R.wff.abate*Math.max(0,fam-R.wff.from));
+const employerRate=ks=>ks?Math.min(ks,.035):0;
+const esctRate=y=>R.esct.find(b=>y<=b[0])[1];
+/* A full year at a steady income y. o={ks,sl,ietc,kids,partner} */
+function year(y,o){
+  const wff=families(o.kids,y+o.partner),tax=incomeTax(y),acc=accLevy(y),sl=o.sl?Math.max(0,y-R.sl.week*52)*R.sl.rate:0,ks=y*o.ks,
+    credit=o.ietc&&wff===0?earnerCredit(y):0,er=y*employerRate(o.ks);
+  return{y,tax,acc,sl,ks,credit,wff,boss:er*(1-esctRate(y+er)),net:y-tax-acc-sl-ks+credit+wff};
+}
+/* Smallest pay rise that lifts yearly take-home by `more` */
+function payFor(y,more,o){const goal=year(y,o).net+more;let lo=y,hi=y+more*8+50000;for(let i=0;i<60;i++){const m=(lo+hi)/2;year(m,o).net>=goal?hi=m:lo=m}return hi}
+/* One pay of g, with n pays a year, the way payroll works it out */
+function slip(g,n,o){
+  const y=g*n,tax=(incomeTax(y)-(o.ietc?earnerCredit(y):0))/n,sl=o.sl?Math.max(0,Math.floor(g)-R.sl.per[n])*R.sl.rate:0;
+  return{net:g-tax-accLevy(y)/n-sl-g*o.ks};
+}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),MAX={xh:24,hours:168,rhours:168,raise:1e6},
+/* Reads 68,000 / $68,000.00 / 68k / 23,95. Anything else is NaN, so it's flagged and never guessed */
+read=v=>{let t=String(v).replace(/[$%\s]/g,''),k=1;if(/k$/i.test(t)){k=1000;t=t.slice(0,-1)}if(/^\d+,\d{1,2}$/.test(t))t=t.replace(',','.');t=t.replace(/,/g,'');return/^\d*\.?\d*$/.test(t)?(parseFloat(t)||0)*k:NaN},
+num=i=>Math.min(MAX[i]||1e7,read($(i).value)||0),nice=(x,d=2)=>x.toLocaleString('en-NZ',{maximumFractionDigits:d});
+const d0=x=>'$'+Math.round(Math.abs(x)).toLocaleString('en-NZ'),d2=x=>'$'+Math.abs(x).toLocaleString('en-NZ',{minimumFractionDigits:2,maximumFractionDigits:2}),show=(i,v)=>{$(i).hidden=!v};
+const FIELDS=[...document.querySelectorAll('input[id],select[id]')];
+const opts=()=>({ks:$('ksin').checked?+$('ks').value:0,sl:$('sl').checked,ietc:$('ietc').checked,kids:+$('kids').value,partner:num('partner')});
+const shift=()=>$('m-shift').checked,cas=()=>shift()&&$('casual').checked?1+R.holiday:1,rh=()=>num('rhours')||40;
+let unit='year',runit='pct',exact=null,rexact=null;
+const raiseBase=()=>exact&&exact.t===$('pay').value?exact.y:$('payper').value==='hour'?num('pay')*rh()*52:num('pay');
+/* What an extra `gross` a year on top of y turns into. once = one pay only, so the loan is worked out on that week */
+function split(y,gross,o,once){const A=year(y,o),B=year(y+gross,o),D=k=>B[k]-A[k];let sl=D('sl');if(once&&o.sl){const w=y/52;sl=(Math.max(0,w+gross-R.sl.week)-Math.max(0,w-R.sl.week))*R.sl.rate}
+  return{tax:D('tax'),acc:D('acc'),sl,ks:D('ks'),credit:D('credit'),wff:D('wff'),boss:D('boss'),hand:D('net')+D('sl')-sl}}
+const TAKE=[['tax','Income tax','Helps pay for schools, hospitals and other public services','#4b6468',1],['acc','ACC levy','Covers you if you get hurt outside work','#fff',1],['sl','Student loan','Comes off what you owe','#7a5a12',1],['ks','KiwiSaver','Still yours, saved for later','#1f6b52',1],['credit','Tax credit you lose','The ME credit shrinks as you earn more','#8a4b2a',-1],['wff','Working for Families you lose','Drops as your family earns more','#8a4b2a',-1]];
+/* Screen readers hear the whole result once typing pauses */
+let said;
+function run(){draw();$('say').classList.toggle('long',$('say').textContent.length>10);clearTimeout(said);said=setTimeout(()=>$('sr').textContent=`${$('lab').textContent}: ${$('say').textContent}. ${$('say2').textContent}`,700)}
+function draw(){
+  const S=shift(),o=opts(),C=cas(),once=S&&$('once').checked,hrs=S?num('hours'):rh(),rate=num('rate')*C,y=S?rate*hrs*52:raiseBase(),per=rate*+$('xrate').value;
+  $('head').textContent=S?"What will an extra shift pay you?":"What is a pay rise really worth?";
+  for(const[i,v]of[['f-shift',S],['f-raise',!S],['rpre',$('raiseu').value!=='pct'],['rsuf',$('raiseu').value==='pct'],['caslab',S],['casnote',C>1],['xratebox',S],['p-shift',S],['p-raise',!S],['rhbox',!S&&($('payper').value==='hour'||$('raiseu').value==='hour')],['ksbox',$('ksin').checked],['partbox',o.kids>0]])show(i,v);
+  const u=$('raiseu').value,r=num('raise'),g=S?num('xh')*per*(once?1:52):u==='pct'?y*r/100:u==='hour'?r*rh()*52:r,d=once?1:52;
+  if(!S)ask(o,y,g);
+  const bad=FIELDS.filter(e=>{const b=e.type==='text'&&isNaN(read(e.value));if(b)e.setAttribute('aria-invalid','true');else e.removeAttribute('aria-invalid');return b&&e.offsetParent});
+  if(!(g>0)||!S&&!y||bad.some(e=>!['want','cpi'].includes(e.id))){$('lab').textContent='In your bank account';$('say').textContent='$0';$('say2').textContent=$('mini').textContent=bad.length?'Check the number outlined in red. Use digits, like 23.95.':S?'Enter your pay and the shift length to see your result.':'Enter your pay and the pay rise to see your result.';$('bar').removeAttribute('aria-label');$('bar').innerHTML=$('lines').innerHTML=$('tips').innerHTML=$('tips2').innerHTML='';return}
+  const q=split(y,g,o,once),hand=q.hand/d,gross=g/d,wk=once?'':' a week',gone=TAKE.map(([k,n,t,c,m])=>[n,q[k]*m/d,c,t]).filter(x=>x[1]>.004);
+  $('lab').textContent=once?'Extra in your bank account':'Extra in your bank account each week';$('say').textContent=S?d2(hand):d0(hand);
+  $('say2').textContent=S&&num('rate')>500?'That hourly pay looks very high. Did you enter your weekly or yearly pay?':S?`That's ${d2(hand/num('xh'))} for each hour you work, after tax.`:`${d0(q.hand)} a year after tax. Your pay goes from ${d0(y)} to ${d0(y+g)} a year${$('payper').value==='hour'?`, or ${d2((y+g)/52/rh())} an hour`:''}.`;
+  $('mini').innerHTML=`<span>${once?'Extra after tax':'Extra a week, after tax'}</span><b>${$('say').textContent}</b>`;
+  const all=[['You keep',Math.max(0,hand),'var(--ink)'],...gone],sum=all.reduce((a,x)=>a+x[1],0)||1;
+  $('bar').innerHTML=all.map(x=>`<i style="width:${x[1]/sum*100}%;background:${x[2]}"></i>`).join('');$('bar').setAttribute('aria-label',`You keep ${Math.round(hand/gross*100)} cents of each extra dollar`);
+  const li=(c,n,v,t='',k='')=>`<li class="${k}"><i style="background:${c}"></i><span>${n}${t?`<small>${t}</small>`:''}</span><b>${v}</b></li>`;
+  $('lines').innerHTML=li('none',S?`${nice(num('xh'))} hour${num('xh')===1?'':'s'} at ${d2(per)}`:'Pay rise, before tax',d2(gross),C>1?'Includes 8% holiday pay':'')+gone.map(([n,v,c,t])=>li(c,n,'−'+d2(v),t)).join('')+(q.credit>.005?li('none','Tax credit you gain','+'+d2(q.credit/d)):'')+li('var(--ink)','You keep',d2(hand),'','tot');
+  const t=[],top=R.tax.filter(b=>b[0]>y&&b[0]<y+g).pop();
+  t.push(['Tax on extra pay',top?`This takes your yearly pay past ${d0(top[0])}, where the tax rate goes up to ${+(R.tax[R.tax.indexOf(top)+1][1]*100).toFixed(1)}%. Only the part above that line is taxed at that rate, so tax alone never leaves you worse off for earning more.`:'Earning more never makes your tax jump on all of your pay. A higher rate only applies to the part above each line.']);
+  if(S){
+    if(once){const w=y/52,pn=slip(w+g,52,o).net-slip(w,52,o).net;if(Math.abs(pn-q.hand)>1)t.push(['Your payslip may differ',`It might show about ${d2(pn)} instead. Payroll guesses your tax from one week, and Inland Revenue works out any refund or bill after 31 March.${q.wff<-.005?' Part of the gap is Working for Families, which you may have to pay back.':''}`])}
+    if(C>1)t.push(['Holiday pay',`Holiday pay is ${d2(gross-gross/C)} of this, before tax. You can only be paid this way if your work is too irregular for normal holidays, or you're on a fixed term under 12 months, and it's in your job agreement. It replaces paid annual holidays, so try to save some.`]);
+    if(num('rate')>0&&num('rate')<R.minWage-.005)t.push(['Your rate looks low',`The adult minimum wage is ${d2(R.minWage)} an hour from age 16. At 16 or 17, you can be paid a starting-out rate of ${d2(R.startWage)} for your first 6 months with an employer. Some 18- and 19-year-olds and trainees can also be paid less. If you supervise or train others, you must get the adult rate. There's no set minimum under 16.`]);
+    else t.push(['Under 20?',`Most workers aged 16 and over must get at least the adult minimum wage of ${d2(R.minWage)} an hour. At 16 or 17, you can be paid a starting-out rate of ${d2(R.startWage)} for your first 6 months with an employer. Some 18- and 19-year-olds and trainees can also be paid less. If you supervise or train others, you must get the adult rate. There's no set minimum under 16, so use the rate in your job agreement.`]);
+    if($('xrate').value==='1')t.push(['Public holidays',`You must be paid at least time and a half for working one. If it's a day you'd normally work, you also get a paid day off later. Change the rate under More options.`]);
+  }
+  if(o.kids&&year(y,{...o,ks:0,sl:false,kids:0}).net+year(o.partner,{ks:0,kids:0,partner:0}).net<R.minFamily)t.push(['Check your family top-up','If you get the minimum family tax credit, it drops by about a dollar for each extra dollar you take home. You could end up with little or no more. Check with Inland Revenue first.']);
+  if(o.ks)t.push(['Your employer adds more',`They usually pay into your KiwiSaver too, if you're aged 16 to 64. With their share, about ${d2((q.ks+q.boss)/d)}${wk} would go into it.`]);
+  $(S?'tips':'tips2').innerHTML=t.map(([h,x])=>`<div><h3>${h}</h3><p>${x}</p></div>`).join('');
+}
+function ask(o,y,g){
+  const hr=$('payper').value==='hour',full=x=>hr?`${d2(Math.ceil(x/52/rh()*100-1e-6)/100)} an hour`:`${d0(x)} a year`,w=num('want'),p=num('cpi'),net=year(y,o).net;
+  const a=y&&w?payFor(y,w*52,o):0,b=y&&p?payFor(y,net*p/100,o):0;
+  $('want-say').textContent=a?`Ask for ${full(a)}.`:'';$('want-2').textContent=a?`That's a pay rise of ${((a/y-1)*100).toFixed(1)}%.`:'';
+  $('cpi-say').textContent=b?`You need ${full(b)} to keep up.`:'';
+  $('cpi-2').textContent=b?`That's a pay rise of ${((b/y-1)*100).toFixed(1)}%. ${!g?'':y+g>=b-1?'The one you entered covers it.':'The one you entered is less, so your money would buy a bit less than it used to.'}`:'';
+}
+/* Switching units converts the number */
+$('payper').addEventListener('change',e=>{const u=e.target.value;if(e.isTrusted&&u!==unit&&num('pay')){const y=exact&&exact.t===$('pay').value?exact.y:unit==='hour'?num('pay')*rh()*52:num('pay'),t=nice(u==='hour'?y/52/rh():y,u==='hour'?2:0);$('pay').value=t;exact={t,y}}unit=u});
+$('raiseu').addEventListener('change',e=>{const u=e.target.value,y=raiseBase();if(e.isTrusted&&u!==runit&&y&&num('raise')){
+  /* Always convert from what was typed, so switching back returns the same number */
+  const from=rexact&&rexact.t===$('raise').value?rexact:{v:num('raise'),u:runit},g=from.u==='pct'?y*from.v/100:from.u==='hour'?from.v*rh()*52:from.v;
+  const t=nice(u===from.u?from.v:u==='hour'?g/52/rh():u==='pct'?g/y*100:g,u==='year'?0:2);$('raise').value=t;rexact={t,v:from.v,u:from.u}}runit=u});
+/* Remember inputs in this browser */
+const KEY='nextdollar-inputs-4',box=e=>/checkbox|radio/.test(e.type);
+let mem=null;try{mem=JSON.parse(localStorage.getItem(KEY))}catch{}
+if(!mem||typeof mem!=='object')mem=null;
+if(mem)for(const e of FIELDS)if(typeof mem[e.id]===(box(e)?'boolean':'string')){if(box(e))e.checked=mem[e.id];else{const was=e.value;e.value=mem[e.id];if(e.tagName==='SELECT'&&e.selectedIndex<0)e.value=was}}
+const sync=()=>{unit=$('payper').value;runit=$('raiseu').value;exact=rexact=null};
+for(const[a,b]of[['m-shift','m-raise'],['once','weekly']])if(!$(a).checked&&!$(b).checked)$(a).checked=true;
+sync();if(mem&&mem._y>0&&typeof mem.pay==='string')exact={t:mem.pay,y:Math.min(1e9,mem._y)};
+const upd=e=>{if(!e.target.id)return;if(['pay','rhours'].includes(e.target.id))exact=rexact=null;try{localStorage.setItem(KEY,JSON.stringify({...Object.fromEntries(FIELDS.map(x=>[x.id,box(x)?x.checked:x.value])),...(exact?{_y:exact.y}:{})}))}catch{}run()};
+document.addEventListener('input',upd);document.addEventListener('change',upd);
+document.querySelector('footer nav').onclick=e=>{const b=e.target.closest('[data-go]');if(!b)return;$(b.dataset.go).checked=true;$(b.dataset.go).dispatchEvent(new Event('input',{bubbles:true}));$(b.dataset.to?'want':b.dataset.go).focus({preventScroll:true});if(b.dataset.to)$(b.dataset.to).scrollIntoView();else scrollTo(0,0)};
+const put=(i,v)=>{$(i).value=v;$(i).dispatchEvent(new Event('input',{bubbles:true}))};
+$('reset').onclick=()=>{const s=shift();for(const e of FIELDS){if(box(e))e.checked=e.defaultChecked;else if(e.tagName==='SELECT')e.selectedIndex=Math.max(0,[...e.options].findIndex(x=>x.defaultSelected));else e.value=e.defaultValue}$(s?'m-shift':'m-raise').checked=true;$('more').open=false;try{localStorage.removeItem(KEY)}catch{}sync();run()};
+document.querySelector('.step').onclick=e=>{const b=e.target.closest('button');if(!b)return;const h=num('xh');put('xh',nice(Math.max(Math.min(.5,h||.5),Math.min(24,h+ +b.dataset.d))))};
+document.addEventListener('focusout',e=>{const i=e.target;if(i.matches?.('input[type=text]')&&i.value.trim()&&!isNaN(read(i.value))){const t=nice(num(i.id));if(t!==i.value){if(exact&&exact.t===i.value)exact.t=t;i.value=t}}});
+/* Keep the answer in view while typing on a phone */
+const seen={},io=new IntersectionObserver(l=>{for(const x of l)seen[x.target.id||'form']=x.isIntersecting;$('mini').classList.toggle('on',!seen.say&&!!seen.form)});io.observe($('say'));io.observe(document.querySelector('.form'));
+run();
+}
+</script>
+</body>
+</html>
