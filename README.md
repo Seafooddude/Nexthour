@@ -7,6 +7,8 @@ It's one plain HTML page with no build step. Everything is worked out in the vis
 ## Files
 
 - `public/index.html`: the whole site (styles, page and calculator)
+- `public/about/`: the About page and headshot
+- `public/sitemap.xml`, `public/robots.txt`: for Google. Update the dates in the sitemap when a page changes
 - `public/fonts/`: the Hanken Grotesk font and its licence
 - `public/_headers`: security settings for Cloudflare
 - `public/404.html`, `public/favicon.svg`: not-found page and tab icon
